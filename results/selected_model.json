@@ -1,0 +1,6 @@
+{
+  "model": "Logistic Regression",
+  "features": "answers only",
+  "baseline_cutoff": 7,
+  "selected_by": "highest 5-fold CV F1 among ML models; ties go to fewer features"
+}
