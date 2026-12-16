@@ -59,7 +59,11 @@ Hold-out set (20%, stratified, 141 records): 100% accuracy, including all 38 ASD
 - A real diagnostic model would need clinician-confirmed labels.
 
 ## Demo
-_Add 2 or 3 screenshots, for example a total of 5 (about 4%), 7 (about 74%) and 8 (about 96%), saved as `images/demo_*.png`, and one line on what the chart shows: red bars push the prediction up, blue bars push it down._
+The chart shows how each answer moves the prediction: red bars push it up, blue bars push it down.
+
+| Total score 5 (about 4%) | Total score 8 (about 96%) |
+|---|---|
+| ![Low score example](images/demo_low.png) | ![High score example](images/demo_high.png) |
 
 ## Run it
 ```bash
