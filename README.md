@@ -84,4 +84,4 @@ DEVELOPER_NOTES.md         architecture, design decisions, limitations
 ```
 
 ## Author
-Albin Michael - M.Sc. Applied Data Science, SRM IST. [LinkedIn](#) | [GitHub](#)
+Albin Michael - M.Sc. Applied Data Science, SRM IST. [LinkedIn](www.linkedin.com/in/albin-michael-774a8a356) | [GitHub](https://github.com/Albin2304)
