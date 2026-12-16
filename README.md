@@ -61,7 +61,7 @@ Hold-out set (20%, stratified, 141 records): 100% accuracy, including all 38 ASD
 ## Demo
 The chart shows how each answer moves the prediction: red bars push it up, blue bars push it down.
 
-| Total score 5 (about 4%) | Total score 8 (about 96%) |
+| Total score 5 (about 3%) | Total score 8 (about 97%) |
 |---|---|
 | ![Low score example](images/demo_low.png) | ![High score example](images/demo_high.png) |
 
