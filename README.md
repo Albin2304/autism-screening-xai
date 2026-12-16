@@ -2,7 +2,7 @@
 
 I built a classifier for ASD traits from the AQ-10 screening questionnaire, explained each prediction answer by answer, and then tested whether the model was actually needed. **It was not: the dataset's label is exactly "total AQ-10 score is at least 7", and a one-line rule reproduces it perfectly.** This repo documents that finding, the evidence for it, and an explainable demo built on the simplest model that works.
 
-> **Live demo:** _add your Streamlit Cloud link here_
+> **Live demo:** https://autism-screening-xai-gsxuzhezwwrypahaqyo6mg.streamlit.app/
 > **Disclaimer:** educational project, not a diagnostic tool.
 
 ## Problem
